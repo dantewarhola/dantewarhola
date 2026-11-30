@@ -37,14 +37,13 @@
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
 **Security & Networking:**
+![CrowdStrike Falcon](https://img.shields.io/badge/CrowdStrike%20Falcon-FC0000?style=flat-square&logo=crowdstrike&logoColor=white)
+![KQL](https://img.shields.io/badge/KQL-0078D4?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D6?style=flat-square)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-<!-- Uncomment only the ones you've actually used:
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
--->
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 **Platforms & Tools:**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -57,8 +56,9 @@
 
 ### 🔭 Currently
 
-- Building: _[what you're working on this month]_
-- Learning: _[e.g., NIST CSF / cloud security / detection engineering]_
-- Open to: conversations about security engineering, GRC, and AI risk roles
+- 📚 **Studying:** Penetration Testing, Security & Privacy, Cybersecurity & Networking, Human Language Technologies (NLP), and Foundations of AI
+- 🧱 **Home lab:** Windows Server 2019 / Active Directory with Group Policy audit logging, plus Pi-hole DNS filtering
+- 🎯 **Seeking:** full-time roles starting June 2027 in SOC, security engineering, GRC / third-party risk, and IAM. Based in Pittsburgh, open to remote or relocating
+- 💬 **Ask me about:** shadow AI risk, and how I found 80 untracked apps among ~2,000 tools during my internship
 
 <p align="center"><sub>📍 Pittsburgh, PA · Always happy to talk security</sub></p>
