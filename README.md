@@ -22,7 +22,7 @@
 |---|---|---|
 | [**LockedInJobs**](https://github.com/dantewarhola/LockedInJobs) | Multi-user job application tracker (TypeScript, Postgres) | Tenant isolation enforced at the database layer with Postgres **row-level security** |
 | [**ShadowMsg**](https://github.com/dantewarhola/ShadowMsg) | Browser-based encrypted messaging (TypeScript) | No accounts and no logs. Rooms are password-protected and messages vanish when the session ends |
-| [**PII Classifier**](https://github.com/dantewarhola/REPO-NAME) | AI agent that detects and classifies PII in text files | Data discovery and classification, the first step of any data-protection program |
+| **PII Classifier** | AI agent that detects and classifies PII in text files | Data discovery and classification, the first step of any data-protection program |
 | [**2048ai**](https://github.com/dantewarhola/2048ai) | Self-taught 2048 AI (Python): n-tuple network, TD learning, expectimax search | Shows ML and algorithms range |
 
 ---
@@ -56,7 +56,7 @@
 
 ### 🔭 Currently
 
-- 📚 **Studying:** Penetration Testing, Security & Privacy, Cybersecurity & Networking, Human Language Technologies (NLP), and Foundations of AI
+- 📚 **Recent coursework:** Penetration Testing, Security & Privacy, Cybersecurity & Networking, Human Language Technologies (NLP), and Foundations of AI
 - 🧱 **Home lab:** Windows Server 2019 / Active Directory with Group Policy audit logging, plus Pi-hole DNS filtering
 - 🎯 **Seeking:** full-time roles starting June 2027 in SOC, security engineering, GRC / third-party risk, and IAM. Based in Pittsburgh, open to remote or relocating
 - 💬 **Ask me about:** shadow AI risk, and how I found 80 untracked apps among ~2,000 tools during my internship
