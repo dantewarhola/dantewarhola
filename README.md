@@ -1,5 +1,5 @@
 <!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=120&section=header&text=Dante%20Warhola&fontSize=42&fontColor=ffffff&fontAlignY=50&desc=Security%20%E2%80%A2%20Risk%20%E2%80%A2%20Secure%20Software&descSize=16&descAlignY=78" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:2ea043,100:0d1117&height=120&section=header&text=Dante%20Warhola&fontSize=42&fontColor=ffffff&fontAlignY=50&desc=Security%20%E2%80%A2%20Risk%20%E2%80%A2%20Secure%20Software&descSize=16&descAlignY=78" width="100%" />
 
 <p align="center">
   <a href="https://linkedin.com/in/dante-warhola/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
